@@ -1,0 +1,486 @@
+{
+  "IDOR": {
+    "module": "idor",
+    "base_url": "http://localhost:3000",
+    "findings": [
+      {
+        "basket_id": 1,
+        "status": 200,
+        "json": {
+          "status": "success",
+          "data": {
+            "id": 1,
+            "coupon": null,
+            "UserId": 1,
+            "createdAt": "2025-09-05T06:15:03.593Z",
+            "updatedAt": "2025-09-05T06:15:03.593Z",
+            "Products": [
+              {
+                "id": 1,
+                "name": "Apple Juice (1000ml)",
+                "description": "The all-time classic.",
+                "price": 1.99,
+                "deluxePrice": 0.99,
+                "image": "apple_juice.jpg",
+                "createdAt": "2025-09-05T06:15:02.899Z",
+                "updatedAt": "2025-09-05T06:15:02.899Z",
+                "deletedAt": null,
+                "BasketItem": {
+                  "ProductId": 1,
+                  "BasketId": 1,
+                  "id": 1,
+                  "quantity": 2,
+                  "createdAt": "2025-09-05T06:15:03.670Z",
+                  "updatedAt": "2025-09-05T06:15:03.670Z"
+                }
+              },
+              {
+                "id": 2,
+                "name": "Orange Juice (1000ml)",
+                "description": "Made from oranges hand-picked by Uncle Dittmeyer.",
+                "price": 2.99,
+                "deluxePrice": 2.49,
+                "image": "orange_juice.jpg",
+                "createdAt": "2025-09-05T06:15:02.899Z",
+                "updatedAt": "2025-09-05T06:15:02.899Z",
+                "deletedAt": null,
+                "BasketItem": {
+                  "ProductId": 2,
+                  "BasketId": 1,
+                  "id": 2,
+                  "quantity": 3,
+                  "createdAt": "2025-09-05T06:15:03.671Z",
+                  "updatedAt": "2025-09-05T06:15:03.671Z"
+                }
+              },
+              {
+                "id": 3,
+                "name": "Eggfruit Juice (500ml)",
+                "description": "Now with even more exotic flavour.",
+                "price": 8.99,
+                "deluxePrice": 8.99,
+                "image": "eggfruit_juice.jpg",
+                "createdAt": "2025-09-05T06:15:02.899Z",
+                "updatedAt": "2025-09-05T06:15:02.899Z",
+                "deletedAt": null,
+                "BasketItem": {
+                  "ProductId": 3,
+                  "BasketId": 1,
+                  "id": 3,
+                  "quantity": 1,
+                  "createdAt": "2025-09-05T06:15:03.671Z",
+                  "updatedAt": "2025-09-05T06:15:03.671Z"
+                }
+              }
+            ]
+          }
+        },
+        "owner": 1,
+        "is_owner": false
+      },
+      {
+        "basket_id": 2,
+        "status": 200,
+        "json": {
+          "status": "success",
+          "data": {
+            "id": 2,
+            "coupon": null,
+            "UserId": 2,
+            "createdAt": "2025-09-05T06:15:03.593Z",
+            "updatedAt": "2025-09-05T06:15:03.593Z",
+            "Products": [
+              {
+                "id": 4,
+                "name": "Raspberry Juice (1000ml)",
+                "description": "Made from blended Raspberry Pi, water and sugar.",
+                "price": 4.99,
+                "deluxePrice": 4.99,
+                "image": "raspberry_juice.jpg",
+                "createdAt": "2025-09-05T06:15:02.899Z",
+                "updatedAt": "2025-09-05T06:15:02.899Z",
+                "deletedAt": null,
+                "BasketItem": {
+                  "ProductId": 4,
+                  "BasketId": 2,
+                  "id": 4,
+                  "quantity": 2,
+                  "createdAt": "2025-09-05T06:15:03.671Z",
+                  "updatedAt": "2025-09-05T06:15:03.671Z"
+                }
+              }
+            ]
+          }
+        },
+        "owner": 2,
+        "is_owner": false
+      },
+      {
+        "basket_id": 3,
+        "status": 200,
+        "json": {
+          "status": "success",
+          "data": {
+            "id": 3,
+            "coupon": null,
+            "UserId": 3,
+            "createdAt": "2025-09-05T06:15:03.593Z",
+            "updatedAt": "2025-09-05T06:15:03.593Z",
+            "Products": [
+              {
+                "id": 4,
+                "name": "Raspberry Juice (1000ml)",
+                "description": "Made from blended Raspberry Pi, water and sugar.",
+                "price": 4.99,
+                "deluxePrice": 4.99,
+                "image": "raspberry_juice.jpg",
+                "createdAt": "2025-09-05T06:15:02.899Z",
+                "updatedAt": "2025-09-05T06:15:02.899Z",
+                "deletedAt": null,
+                "BasketItem": {
+                  "ProductId": 4,
+                  "BasketId": 3,
+                  "id": 5,
+                  "quantity": 1,
+                  "createdAt": "2025-09-05T06:15:03.671Z",
+                  "updatedAt": "2025-09-05T06:15:03.671Z"
+                }
+              }
+            ]
+          }
+        },
+        "owner": 3,
+        "is_owner": false
+      }
+    ],
+    "error": null,
+    "current_user_id": 23,
+    "jwt_header": {
+      "typ": "JWT",
+      "alg": "RS256"
+    },
+    "jwt_payload_sample": {
+      "iat": 1757107394
+    },
+    "summary": {
+      "total_scanned": 3,
+      "accessible": [
+        1,
+        2,
+        3
+      ],
+      "idor_examples": [
+        {
+          "basket_id": 1,
+          "status": 200,
+          "json": {
+            "status": "success",
+            "data": {
+              "id": 1,
+              "coupon": null,
+              "UserId": 1,
+              "createdAt": "2025-09-05T06:15:03.593Z",
+              "updatedAt": "2025-09-05T06:15:03.593Z",
+              "Products": [
+                {
+                  "id": 1,
+                  "name": "Apple Juice (1000ml)",
+                  "description": "The all-time classic.",
+                  "price": 1.99,
+                  "deluxePrice": 0.99,
+                  "image": "apple_juice.jpg",
+                  "createdAt": "2025-09-05T06:15:02.899Z",
+                  "updatedAt": "2025-09-05T06:15:02.899Z",
+                  "deletedAt": null,
+                  "BasketItem": {
+                    "ProductId": 1,
+                    "BasketId": 1,
+                    "id": 1,
+                    "quantity": 2,
+                    "createdAt": "2025-09-05T06:15:03.670Z",
+                    "updatedAt": "2025-09-05T06:15:03.670Z"
+                  }
+                },
+                {
+                  "id": 2,
+                  "name": "Orange Juice (1000ml)",
+                  "description": "Made from oranges hand-picked by Uncle Dittmeyer.",
+                  "price": 2.99,
+                  "deluxePrice": 2.49,
+                  "image": "orange_juice.jpg",
+                  "createdAt": "2025-09-05T06:15:02.899Z",
+                  "updatedAt": "2025-09-05T06:15:02.899Z",
+                  "deletedAt": null,
+                  "BasketItem": {
+                    "ProductId": 2,
+                    "BasketId": 1,
+                    "id": 2,
+                    "quantity": 3,
+                    "createdAt": "2025-09-05T06:15:03.671Z",
+                    "updatedAt": "2025-09-05T06:15:03.671Z"
+                  }
+                },
+                {
+                  "id": 3,
+                  "name": "Eggfruit Juice (500ml)",
+                  "description": "Now with even more exotic flavour.",
+                  "price": 8.99,
+                  "deluxePrice": 8.99,
+                  "image": "eggfruit_juice.jpg",
+                  "createdAt": "2025-09-05T06:15:02.899Z",
+                  "updatedAt": "2025-09-05T06:15:02.899Z",
+                  "deletedAt": null,
+                  "BasketItem": {
+                    "ProductId": 3,
+                    "BasketId": 1,
+                    "id": 3,
+                    "quantity": 1,
+                    "createdAt": "2025-09-05T06:15:03.671Z",
+                    "updatedAt": "2025-09-05T06:15:03.671Z"
+                  }
+                }
+              ]
+            }
+          },
+          "owner": 1,
+          "is_owner": false
+        },
+        {
+          "basket_id": 2,
+          "status": 200,
+          "json": {
+            "status": "success",
+            "data": {
+              "id": 2,
+              "coupon": null,
+              "UserId": 2,
+              "createdAt": "2025-09-05T06:15:03.593Z",
+              "updatedAt": "2025-09-05T06:15:03.593Z",
+              "Products": [
+                {
+                  "id": 4,
+                  "name": "Raspberry Juice (1000ml)",
+                  "description": "Made from blended Raspberry Pi, water and sugar.",
+                  "price": 4.99,
+                  "deluxePrice": 4.99,
+                  "image": "raspberry_juice.jpg",
+                  "createdAt": "2025-09-05T06:15:02.899Z",
+                  "updatedAt": "2025-09-05T06:15:02.899Z",
+                  "deletedAt": null,
+                  "BasketItem": {
+                    "ProductId": 4,
+                    "BasketId": 2,
+                    "id": 4,
+                    "quantity": 2,
+                    "createdAt": "2025-09-05T06:15:03.671Z",
+                    "updatedAt": "2025-09-05T06:15:03.671Z"
+                  }
+                }
+              ]
+            }
+          },
+          "owner": 2,
+          "is_owner": false
+        },
+        {
+          "basket_id": 3,
+          "status": 200,
+          "json": {
+            "status": "success",
+            "data": {
+              "id": 3,
+              "coupon": null,
+              "UserId": 3,
+              "createdAt": "2025-09-05T06:15:03.593Z",
+              "updatedAt": "2025-09-05T06:15:03.593Z",
+              "Products": [
+                {
+                  "id": 4,
+                  "name": "Raspberry Juice (1000ml)",
+                  "description": "Made from blended Raspberry Pi, water and sugar.",
+                  "price": 4.99,
+                  "deluxePrice": 4.99,
+                  "image": "raspberry_juice.jpg",
+                  "createdAt": "2025-09-05T06:15:02.899Z",
+                  "updatedAt": "2025-09-05T06:15:02.899Z",
+                  "deletedAt": null,
+                  "BasketItem": {
+                    "ProductId": 4,
+                    "BasketId": 3,
+                    "id": 5,
+                    "quantity": 1,
+                    "createdAt": "2025-09-05T06:15:03.671Z",
+                    "updatedAt": "2025-09-05T06:15:03.671Z"
+                  }
+                }
+              ]
+            }
+          },
+          "owner": 3,
+          "is_owner": false
+        }
+      ]
+    }
+  },
+  "Cryptographic": {
+    "module": "crypto",
+    "base_url": "http://localhost:3000",
+    "issues": [
+      "No TLS: using HTTP instead of HTTPS",
+      "Missing HSTS header",
+      "JWT missing expiration (exp) claim"
+    ],
+    "details": {
+      "uses_https": false,
+      "homepage_headers": {
+        "access-control-allow-origin": "*",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "feature-policy": "payment 'self'",
+        "x-recruiting": "/#/jobs",
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=0",
+        "last-modified": "Fri, 05 Sep 2025 06:15:04 GMT",
+        "etag": "W/\"138f5-1991883a4dc\"",
+        "content-type": "text/html; charset=UTF-8",
+        "vary": "Accept-Encoding",
+        "content-encoding": "gzip",
+        "date": "Fri, 05 Sep 2025 21:23:14 GMT",
+        "connection": "keep-alive",
+        "keep-alive": "timeout=5",
+        "transfer-encoding": "chunked"
+      },
+      "login_status": 200,
+      "login_response_sample": {
+        "authentication": {
+          "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdGF0dXMiOiJzdWNjZXNzIiwiZGF0YSI6eyJpZCI6MjMsInVzZXJuYW1lIjoiIiwiZW1haWwiOiJ0ZXN0MUBnbWFpbC5jb20iLCJwYXNzd29yZCI6IjY4YTI0ODc4Y2M1Njg3NjZiNzM1YzYyYmU1ZjMwNmVkIiwicm9sZSI6ImN1c3RvbWVyIiwiZGVsdXhlVG9rZW4iOiIiLCJsYXN0TG9naW5JcCI6IjAuMC4wLjAiLCJwcm9maWxlSW1hZ2UiOiIvYXNzZXRzL3B1YmxpYy9pbWFnZXMvdXBsb2Fkcy9kZWZhdWx0LnN2ZyIsInRvdHBTZWNyZXQiOiIiLCJpc0FjdGl2ZSI6dHJ1ZSwiY3JlYXRlZEF0IjoiMjAyNS0wOS0wNSAwNzowNjo1MC4zNzEgKzAwOjAwIiwidXBkYXRlZEF0IjoiMjAyNS0wOS0wNSAwNzowNjo1MC4zNzEgKzAwOjAwIiwiZGVsZXRlZEF0IjpudWxsfSwiaWF0IjoxNzU3MTA3Mzk1fQ.EvnlKAIhjiOPCFkOFBrA39PTdkpgNqn0gYfqKMFxXgl_TX8ZghkCruzuvUFd6dtg8dpQM-20VOstjQr3DmRMogg6KnwqMetmae0wUOurfdFaXfOvWWz1wX0upFOC2uJWDS6IMUtPlrU1EvOd9eNtQGlltVFplwIPUZ41b3bBzJQ",
+          "bid": 6,
+          "umail": "test1@gmail.com"
+        }
+      },
+      "set_cookie_raw": null,
+      "cookies_parsed": [],
+      "jwt_header": {
+        "typ": "JWT",
+        "alg": "RS256"
+      },
+      "jwt_payload": {
+        "status": "success",
+        "data": {
+          "id": 23,
+          "username": "",
+          "email": "test1@gmail.com",
+          "password": "68a24878cc568766b735c62be5f306ed",
+          "role": "customer",
+          "deluxeToken": "",
+          "lastLoginIp": "0.0.0.0",
+          "profileImage": "/assets/public/images/uploads/default.svg",
+          "totpSecret": "",
+          "isActive": true,
+          "createdAt": "2025-09-05 07:06:50.371 +00:00",
+          "updatedAt": "2025-09-05 07:06:50.371 +00:00",
+          "deletedAt": null
+        },
+        "iat": 1757107395
+      },
+      "verdict": "CRYPTO FAILURES DETECTED"
+    }
+  },
+  "Misconfiguration": {
+    "module": "misconfig",
+    "base_url": "http://localhost:3000",
+    "missing_headers": [
+      "content-security-policy",
+      "referrer-policy",
+      "permissions-policy",
+      "strict-transport-security"
+    ],
+    "discovered": [
+      {
+        "path": "/robots.txt",
+        "status": 200,
+        "length": 28,
+        "snippet": "User-agent: *\nDisallow: /ftp"
+      },
+      {
+        "path": "/.git/HEAD",
+        "status": 200,
+        "length": 80117,
+        "snippet": "<!--\n  ~ Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.\n  ~ SPDX-License-Identifier: MIT\n  -->\n\n<!doctype html>\n<html lang=\"en\" data-beasties-container>\n<head>\n  <meta charset=\"utf-8\">\n  <title>OWASP Juice Shop</title>\n  <meta name=\"description\" content=\"Probably the most modern and sophisticated insecure web application\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link id=\"favicon\" rel=\"icon\" type=\"image/x-icon\" href=\"assets/public/favicon_js.ico\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css\">\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js\"></script>\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/jquery/2.2"
+      },
+      {
+        "path": "/.env",
+        "status": 200,
+        "length": 80117,
+        "snippet": "<!--\n  ~ Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.\n  ~ SPDX-License-Identifier: MIT\n  -->\n\n<!doctype html>\n<html lang=\"en\" data-beasties-container>\n<head>\n  <meta charset=\"utf-8\">\n  <title>OWASP Juice Shop</title>\n  <meta name=\"description\" content=\"Probably the most modern and sophisticated insecure web application\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link id=\"favicon\" rel=\"icon\" type=\"image/x-icon\" href=\"assets/public/favicon_js.ico\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css\">\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js\"></script>\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/jquery/2.2"
+      },
+      {
+        "path": "/ftp",
+        "status": 200,
+        "length": 11296,
+        "snippet": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta charset='utf-8'> \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\" />\n    <title>listing directory /ftp</title>\n    <style>* {\n  margin: 0;\n  padding: 0;\n  outline: 0;\n}\n\nbody {\n  padding: 80px 100px;\n  font: 13px \"Helvetica Neue\", \"Lucida Grande\", \"Arial\";\n  background: #ECE9E9 -webkit-gradient(linear, 0% 0%, 0% 100%, from(#fff), to(#ECE9E9));\n  background: #ECE9E9 -moz-linear-gradient(top, #fff, #ECE9E9);\n  background-repeat: no-repeat;\n  color: #555;\n  -webkit-font-smoothing: antialiased;\n}\nh1, h2, h3 {\n  font-size: 22px;\n  color: #343434;\n}\nh1 em, h2 em {\n  padding: 0 5px;\n  font-weight: normal;\n}\nh1 {\n  font-size: 60px;\n}\nh2 {\n  margin-top: 10px;\n}\nh3 {\n  margin: 5px 0 10px 0;\n  pad"
+      },
+      {
+        "path": "/public",
+        "status": 200,
+        "length": 80117,
+        "snippet": "<!--\n  ~ Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.\n  ~ SPDX-License-Identifier: MIT\n  -->\n\n<!doctype html>\n<html lang=\"en\" data-beasties-container>\n<head>\n  <meta charset=\"utf-8\">\n  <title>OWASP Juice Shop</title>\n  <meta name=\"description\" content=\"Probably the most modern and sophisticated insecure web application\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link id=\"favicon\" rel=\"icon\" type=\"image/x-icon\" href=\"assets/public/favicon_js.ico\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css\">\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js\"></script>\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/jquery/2.2"
+      },
+      {
+        "path": "/uploads",
+        "status": 200,
+        "length": 80117,
+        "snippet": "<!--\n  ~ Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.\n  ~ SPDX-License-Identifier: MIT\n  -->\n\n<!doctype html>\n<html lang=\"en\" data-beasties-container>\n<head>\n  <meta charset=\"utf-8\">\n  <title>OWASP Juice Shop</title>\n  <meta name=\"description\" content=\"Probably the most modern and sophisticated insecure web application\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link id=\"favicon\" rel=\"icon\" type=\"image/x-icon\" href=\"assets/public/favicon_js.ico\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css\">\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js\"></script>\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/jquery/2.2"
+      },
+      {
+        "path": "/config.json",
+        "status": 200,
+        "length": 80117,
+        "snippet": "<!--\n  ~ Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.\n  ~ SPDX-License-Identifier: MIT\n  -->\n\n<!doctype html>\n<html lang=\"en\" data-beasties-container>\n<head>\n  <meta charset=\"utf-8\">\n  <title>OWASP Juice Shop</title>\n  <meta name=\"description\" content=\"Probably the most modern and sophisticated insecure web application\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link id=\"favicon\" rel=\"icon\" type=\"image/x-icon\" href=\"assets/public/favicon_js.ico\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css\">\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js\"></script>\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/jquery/2.2"
+      },
+      {
+        "path": "/swagger",
+        "status": 200,
+        "length": 80117,
+        "snippet": "<!--\n  ~ Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.\n  ~ SPDX-License-Identifier: MIT\n  -->\n\n<!doctype html>\n<html lang=\"en\" data-beasties-container>\n<head>\n  <meta charset=\"utf-8\">\n  <title>OWASP Juice Shop</title>\n  <meta name=\"description\" content=\"Probably the most modern and sophisticated insecure web application\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link id=\"favicon\" rel=\"icon\" type=\"image/x-icon\" href=\"assets/public/favicon_js.ico\">\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css\">\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js\"></script>\n  <script src=\"//cdnjs.cloudflare.com/ajax/libs/jquery/2.2"
+      },
+      {
+        "path": "/api-docs",
+        "status": 200,
+        "length": 3106,
+        "snippet": "\n<!-- HTML for static distribution bundle build -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  \n  <title>Swagger UI</title>\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"./swagger-ui.css\" >\n  <link rel=\"icon\" type=\"image/png\" href=\"./favicon-32x32.png\" sizes=\"32x32\" /><link rel=\"icon\" type=\"image/png\" href=\"./favicon-16x16.png\" sizes=\"16x16\" />\n  <style>\n    html\n    {\n      box-sizing: border-box;\n      overflow: -moz-scrollbars-vertical;\n      overflow-y: scroll;\n    }\n    *,\n    *:before,\n    *:after\n    {\n      box-sizing: inherit;\n    }\n\n    body {\n      margin:0;\n      background: #fafafa;\n    }\n  </style>\n</head>\n\n<body>\n\n<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" style=\"position:absolute;width:0;height:0\">\n  <defs>\n  "
+      }
+    ],
+    "issues": [
+      "Missing security headers: content-security-policy, referrer-policy, permissions-policy, strict-transport-security",
+      "Exposed path: /robots.txt",
+      "Exposed path: /.git/HEAD",
+      "Exposed path: /.env",
+      "Exposed path: /ftp",
+      "Exposed path: /public",
+      "Exposed path: /uploads",
+      "Exposed path: /config.json",
+      "Exposed path: /swagger",
+      "Exposed path: /api-docs"
+    ],
+    "headers": {
+      "access-control-allow-origin": "*",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "feature-policy": "payment 'self'",
+      "x-recruiting": "/#/jobs",
+      "accept-ranges": "bytes",
+      "cache-control": "public, max-age=0",
+      "last-modified": "Fri, 05 Sep 2025 06:15:04 GMT",
+      "etag": "W/\"138f5-1991883a4dc\"",
+      "content-type": "text/html; charset=UTF-8",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip",
+      "date": "Fri, 05 Sep 2025 21:23:14 GMT",
+      "connection": "keep-alive",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked"
+    },
+    "verdict": "SECURITY MISCONFIGURATIONS DETECTED"
+  }
+}
